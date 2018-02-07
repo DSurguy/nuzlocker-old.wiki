@@ -16,7 +16,7 @@ Rough deliverables by version
   - pokeapi proxy cache
 - __0.2.0__
   - Some style/design
-  - authentication
+  - authentication and registration
   - basic database/store architecture
 - __0.3.0__
   - Load game data from pokeapi and allow run creation
